@@ -1,5 +1,19 @@
-## Knowledges
+## Rare Knowledges
 
-* [BigInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#bigint_type), `2n ** 3n === 8n` 
-* [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#string_type), `immutable`, use it as `textual-data-only`
-* [Symbol](https://developer.mozilla.org/en-US/docs/Glossary/Symbol), unique identifier, [Well-known Symbols](https://tc39.es/ecma262/#table-well-known-symbols)
+### Types
+
+* [BigInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#bigint_type):  `arbitrary precision`, `2n ** 53n === 9007199254740992n`
+* [String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#string_type):  `immutable`, use it as 'textual-data-only'
+* [Symbol](https://developer.mozilla.org/en-US/docs/Glossary/Symbol):  `unique identifier`, [Well-known Symbols](https://tc39.es/ecma262/#table-well-known-symbols)(`Symbol.hasInstance`, `Symbol.iterator`)
+* [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures#objects):  `a collection of properties`
+  * `key` is String or Symbol, `value` can be any type
+  * `data property`, `accessor property`
+  * hashmap ~= object
+  * `Function`, `Array` are also objects
+*  [Value Types and Reference Types](https://codeburst.io/explaining-value-vs-reference-in-javascript-647a975e12a0)
+* [Coercion](https://dev.to/promhize/what-you-need-to-know-about-javascripts-implicit-coercion-e23):  type convertion, too complex to avoid it! `3 * "3" = ?`
+* `==` or `===`, always use `===`
+  * `1 == "1"`, *true*, perform type coercion
+  * `1 === "1"`, *false*
+  * Falsy Values: *false, 0, "", null, undefined, NaN*
+
