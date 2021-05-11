@@ -19,8 +19,8 @@
 
 ### Advanced
 
-* [Closure](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)（闭包） & [Scope Chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures#closure_scope_chain)（作用域链）
-
+* [Closure and Scope Chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)（闭包和作用域链）
+* [Inheritance and the prototype chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain)（JS继承和原型链）
 
 ### Books
 
