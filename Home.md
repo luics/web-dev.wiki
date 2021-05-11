@@ -1,4 +1,4 @@
-## Rare Knowledges
+## 扩展知识点
 
 ### Types
 
@@ -21,3 +21,7 @@
 
 * [Closure](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)（闭包） & [Scope Chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures#closure_scope_chain)（作用域链）
 
+
+### Books
+
+* [《ES6入门教程》](http://es6.ruanyifeng.com/)
