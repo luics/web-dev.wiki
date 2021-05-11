@@ -17,3 +17,7 @@
   * `1 === "1"`, *false*
   * Falsy Values: *false, 0, "", null, undefined, NaN*
 
+### Advanced
+
+* [Closure](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)（闭包） & [Scope Chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures#closure_scope_chain)（作用域链）
+
