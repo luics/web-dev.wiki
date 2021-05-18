@@ -16,6 +16,8 @@
   * `1 == "1"`, *true*, perform type coercion
   * `1 === "1"`, *false*
   * Falsy Values: *false, 0, "", null, undefined, NaN*
+  
+  
 
 ## 文章和书
 
@@ -24,6 +26,10 @@
 * [Memory Management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)，内存管理
 * [EventLoop](https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop)，并发模型和事件循环
 * [《ES6入门教程》](http://es6.ruanyifeng.com/)，书
+* [《JavaScript 语言精粹》](https://book.douban.com/subject/3590768/) ，by Douglas Crockford（“JSON 之父”）
+* [《Learning Advanced JavaScript》](http://ejohn.org/apps/learn/) ，by John Resig（JQuery 作者）
+
+
 
 ## 协议
 
