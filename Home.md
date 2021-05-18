@@ -26,4 +26,4 @@
 
 ### Books
 
-* [《ES6入门教程》](http://es6.ruanyifeng.com/)
+* [《ES6入门教程》](http://es6.ruanyifeng.com/)，简洁明了
