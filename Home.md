@@ -33,6 +33,6 @@
 
 ## 协议
 
-* [JS Standard](https://tc39.es/ecma262/), ECMAScript-262
+* [JS Standard](https://tc39.es/ecma262/), ECMAScript or ECMA-262
 * [HTML Standard](https://html.spec.whatwg.org/)
 * [CSS Standard](https://www.w3.org/TR/css-2020/)
