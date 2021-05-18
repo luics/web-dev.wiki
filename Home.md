@@ -22,7 +22,7 @@
 * [Closure and Scope Chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures)，闭包和作用域链
 * [Inheritance and the prototype chain](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain)，JS继承和原型链
 * [Memory Management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)，内存管理
-* [EventLoop](https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop)，并发模型事件循环
+* [EventLoop](https://developer.mozilla.org/en-US/docs/Web/JavaScript/EventLoop)，并发模型和事件循环
 
 ### Books
 
