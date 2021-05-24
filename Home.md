@@ -32,15 +32,21 @@
 
 ### CSS
 
-* CSS is NOT a programming language. CSS is a style sheet language. CSS is what you use to selectively style HTML elements. This CSS selects paragraph text, setting the color to red:
+* CSS is ***NOT*** a programming language. CSS is what you use to ***selectively*** style HTML elements. 
 
-  ```css
-  p {
-    color: red;
-  }
-  ```
+  *  `p{color:red;}`，This CSS selects paragraph text, setting the color to red
 
+  ![](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/CSS_basics/css-declaration-small.png)
 
+  * 选择器（Selector），`p`
+  * 规则（Decalration/Rule），`color: red;`
+    * 属性（Property），或属性名，`color`
+    * 属性值（Property value），`red`
+
+* [Cascade & Specificity & Inheritance](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Cascade_and_inheritance#understanding_inheritance)，级联、优先级和继承，CSS最核心的概念
+  * 级联（Cascade）：一个元素可以被多个选择器命中
+  * 优先级（Specificity）：级联状态下，如何确定命中的规则
+  * 继承（Inheritance）：无特定规则，跟着感觉走，如`color`可继承、`width`不可继承
 
 
 
@@ -61,6 +67,7 @@
 * API手册
   * [JS Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
   * [CSS Reference](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference)
+    * [CSS Selectors Table](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/Selectors#reference_table_of_selectors)，选择器
   * [HTML Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference) 
 * 协议
   * [JS Standard](https://tc39.es/ecma262/), ECMAScript or ECMA-262
